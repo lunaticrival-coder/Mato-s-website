@@ -1,6 +1,6 @@
 {
-  "name": "My App",
-  "short_name": "My App",
+  "name": "Maseno Campus Connect",
+  "short_name": "MCP",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
