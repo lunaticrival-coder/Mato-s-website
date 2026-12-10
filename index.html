@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="manifest.webmanifest">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MasenoCampusConnect</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f0ff;
+  color: #29213b;
+}
+
+header {
+  background: linear-gradient(135deg, #6426b8, #ed4b9b);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  font-size: 27px;
+}
+
+nav {
+  background: #351568;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.hero h2 {
+  color: #6426b8;
+  font-size: 27px;
+}
+
+.hero p {
+  line-height: 1.7;
+}
+
+button {
+  background: #ed4b9b;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+section {
+  background: white;
+  margin: 18px;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 9px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.student-card {
+  background: #f5f0ff;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+}
+
+footer {
+  background: #351568;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MasenoCampusConnect</h1>
+<p>Connect. Belong. Discover.</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#register">Register</a>
+<a href="#membership">Membership</a>
+<a href="#discover">Discover</a>
+<a href="#login">Login</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>Your Campus, Your Community!</h2>
+<p>
+Meet fellow adult students, discover campus activities,
+make friends and build meaningful connections.
+</p>
+<button onclick="document.getElementById('register').scrollIntoView()">
+Join Our Community
+</button>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+MasenoCampusConnect is a campus community platform
+designed to bring adult students together through
+friendships, networking, discussions and events.
+</p>
+</section>
+
+<section id="register">
+<h2>Join MasenoCampusConnect</h2>
+<p>Register to join our adult student community.</p>
+
+<form onsubmit="alert('Demo registration only. Account creation is not yet active.'); return false;">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Personal Email Address" required>
+
+<input type="number" placeholder="Age (18+)" min="18" required>
+
+<input type="text" placeholder="Course (e.g. BAF)" required>
+
+<select required>
+<option value="">Select Year of Study</option>
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+<option>Fourth Year</option>
+<option>Fifth Year</option>
+<option>Other</option>
+</select>
+
+<input type="password" placeholder="Create Password" required>
+
+<button type="submit">Create Account</button>
+
+</form>
+</section>
+
+<section id="login">
+<h2>Welcome Back!</h2>
+<p>Login to MasenoCampusConnect.</p>
+
+<form onsubmit="alert('Demo login only. Secure login is not yet connected.'); return false;">
+
+<input type="email" placeholder="Enter your email address" required>
+
+<input type="password" placeholder="Enter your password" required>
+
+<button type="submit">Login</button>
+
+</form>
+
+<p>Forgot your password?
+<a href="#register">Create a new account</a>
+</p>
+</section>
+
+<section id="profile">
+<h2>Create Your Student Profile</h2>
+<p>Introduce yourself to the campus community.</p>
+
+<form onsubmit="alert('Profile demo only. Saving requires a backend.'); return false;">
+
+<label>Upload Profile Photo</label>
+<input type="file" accept="image/*" required>
+
+<input type="text" placeholder="Your Display Name" required>
+
+<input type="number" placeholder="Your Age" min="18" required>
+
+<input type="text" placeholder="Your Course" required>
+
+<input type="text" placeholder="Your Hobbies and Interests">
+
+<textarea placeholder="Write a short bio about yourself" rows="4"></textarea>
+
+<button type="submit">Create My Profile</button>
+
+</form>
+</section>
+
+<section id="membership">
+<h2>Membership Plans</h2>
+
+<h3>Free Trial</h3>
+<p>Explore the community during your free trial.</p>
+
+<h3>Premium Membership</h3>
+<p>Access additional community and networking features.</p>
+<p>Membership prices will be announced before launch.</p>
+
+</section>
+
+<section id="checkout">
+<h2>Upgrade to Premium</h2>
+
+<h3>KSh 250 / Month</h3>
+<p>Enjoy a full month of premium campus community features.</p>
+
+<h3>Your Membership</h3>
+<p>Free Trial: 24 Hours</p>
+<p>Premium: KSh 250 per month</p>
+
+<h3>Choose Payment Method</h3>
+
+<button onclick="alert('M-Pesa payment integration coming soon!')">
+Pay with M-Pesa
+</button>
+
+<br><br>
+
+<button onclick="alert('Airtel Money coming soon!')">
+Airtel Money
+</button>
+
+<p style="font-size:12px; color:gray;">
+Payments are currently in demonstration mode.
+No actual money will be charged.
+</p>
+</section>
+
+<section id="discover">
+<h2>Discover Campus Members</h2>
+<p>Meet adult students and discover shared interests.</p>
+
+<input type="text" id="searchStudent"
+placeholder="Search by course..."
+onkeyup="searchMembers()">
+
+<div id="studentList">
+
+<div class="student-card">
+<h3>Student Member 1</h3>
+<p>Course: Accounting and Finance</p>
+<p>Interests: Music, Fashion</p>
+<button onclick="alert('Demo connection request!')">
+Connect
+</button>
+</div>
+
+<div class="student-card">
+<h3>Student Member 2</h3>
+<p>Course: Business Administration</p>
+<p>Interests: Movies, Travel</p>
+<button onclick="alert('Demo connection request!')">
+Connect
+</button>
+</div>
+
+</div>
+</section>
+
+<section id="messages">
+<h2>Campus Messages</h2>
+<p>Connect and communicate with other members.</p>
+
+<div style="background:#f5f0ff; padding:15px; border-radius:12px;">
+
+<h3>Student Member 1</h3>
+
+<div id="chatBox" style="height:150px; overflow-y:auto; background:white; padding:10px; border-radius:8px;">
+<p style="color:gray;">Your conversation will appear here.</p>
+</div>
+
+<input type="text" id="messageInput"
+placeholder="Type your message...">
+
+<button onclick="sendMessage()">Send Message</button>
+
+</div>
+
+<p style="font-size:12px; color:gray;">
+Demo messaging only. Messages are not saved or delivered.
+</p>
+</section>
+
+<section id="notifications">
+<h2>Notifications 🔔</h2>
+<p>Stay updated with your campus community.</p>
+
+<div style="background:#f5f0ff; padding:15px; border-radius:12px; margin-bottom:10px;">
+<h3>New Connection</h3>
+<p>You have a new connection request.</p>
+</div>
+
+<div style="background:#fce4f1; padding:15px; border-radius:12px; margin-bottom:10px;">
+<h3>New Message</h3>
+<p>You have received a new message.</p>
+</div>
+
+<div style="background:#e8f5e9; padding:15px; border-radius:12px;">
+<h3>Membership Reminder</h3>
+<p>Your premium membership expiry is approaching.</p>
+</div>
+
+<button onclick="alert('You have viewed your demo notifications!')">
+Mark All as Read
+</button>
+
+</section>
+
+<section id="safety">
+<h2>Privacy & Safety 🔐</h2>
+<p>Your safety matters to us.</p>
+
+<div style="background:#f5f0ff; padding:15px; border-radius:12px; margin-bottom:12px;">
+<h3>Profile Privacy</h3>
+<p>Choose who can view your student profile.</p>
+
+<select>
+<option>Visible to members</option>
+<option>Connections only</option>
+<option>Private</option>
+</select>
+</div>
+
+<div style="background:#fce4f1; padding:15px; border-radius:12px; margin-bottom:12px;">
+<h3>Block a Member</h3>
+<p>Prevent unwanted contact from another member.</p>
+
+<button onclick="alert('Demo only: Blocking requires a connected account system.')">
+Block Member
+</button>
+</div>
+
+<div style="background:#e8f5e9; padding:15px; border-radius:12px;">
+<h3>Report a Member</h3>
+<p>Report inappropriate behaviour to the moderation team.</p>
+
+<button onclick="alert('Demo only: Reporting system is not yet connected.')">
+Report Member
+</button>
+</div>
+
+</section>
+
+<script>
+
+function searchMembers() {
+    let search = document.getElementById("searchStudent").value.toLowerCase();
+
+    let cards = document.getElementsByClassName("student-card");
+
+    for (let i = 0; i < cards.length; i++) {
+        let content = cards[i].innerText.toLowerCase();
+
+        cards[i].style.display =
+        content.includes(search) ? "block" : "none";
+    }
+}
+
+function sendMessage() {
+    let input = document.getElementById("messageInput");
+    let message = input.value.trim();
+
+    if (message === "") {
+        alert("Please type a message first.");
+        return;
+    }
+
+    let chatBox = document.getElementById("chatBox");
+
+    if (chatBox.querySelector("p[style]")) {
+        chatBox.innerHTML = "";
+    }
+
+    let newMessage = document.createElement("p");
+    newMessage.textContent = "You: " + message;
+
+    chatBox.appendChild(newMessage);
+
+    input.value = "";
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+</script>
+
+<footer>
+<p>© 2026 MasenoCampusConnect</p>
+<p>Connect. Belong. Discover.</p>
+</footer>
+
+</body>
+</html>
